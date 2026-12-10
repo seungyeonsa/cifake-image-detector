@@ -1,0 +1,63 @@
+{
+  "threshold_source": "outputs/omniaid_v2_arena_20261210/omniaid_v2_validation_predictions.csv",
+  "evaluation_source": "outputs/omniaid_v2_arena_20261210/omniaid_v2_finetuned_test_predictions.csv",
+  "validation_sample_count": 246,
+  "validation_label_counts": {
+    "real": 150,
+    "fake": 96
+  },
+  "selection_rule": "maximum validation accuracy subject to validation real FPR <= 0.0500",
+  "max_real_fpr": 0.05,
+  "chosen_validation": {
+    "threshold": 0.6085895895957947,
+    "n": 246,
+    "accuracy": 0.9186991869918699,
+    "confusion_true_real_fake__pred_real_fake": [
+      [
+        144,
+        6
+      ],
+      [
+        14,
+        82
+      ]
+    ],
+    "real_fpr": 0.04,
+    "fake_recall": 0.8541666666666666
+  },
+  "unconstrained_validation_accuracy_max": {
+    "threshold": 0.43299469351768494,
+    "n": 246,
+    "accuracy": 0.9227642276422764,
+    "confusion_true_real_fake__pred_real_fake": [
+      [
+        139,
+        11
+      ],
+      [
+        8,
+        88
+      ]
+    ],
+    "real_fpr": 0.07333333333333333,
+    "fake_recall": 0.9166666666666666
+  },
+  "evaluation": {
+    "threshold": 0.6085895895957947,
+    "n": 453,
+    "accuracy": 0.8388520971302428,
+    "confusion_true_real_fake__pred_real_fake": [
+      [
+        146,
+        13
+      ],
+      [
+        60,
+        234
+      ]
+    ],
+    "real_fpr": 0.08176100628930817,
+    "fake_recall": 0.7959183673469388
+  },
+  "warning": "Evaluation rows are not used to choose the threshold. A dataset-shifted evaluation FPR can exceed the validation cap."
+}

@@ -3,5 +3,13 @@ __pycache__/
 .venv/
 venv/
 data/
+outputs/omniaid_v2_cifake_trial/
+outputs/pretrained/
+outputs/omniaid_v2_cifake_8192_20261210/*.pt
+outputs/omniaid_v2_arena_20261210/*.pt
+outputs/omniaid_v2_arena_after_cifake8192_20261210/*.pt
+foodproof/Gemini_Generated_Image_irw4j8irw4j8irw4.zip
+foodproof/real_data.zip
+drive-download-20261210T025245Z-1-001.zip
 *.log
 .DS_Store

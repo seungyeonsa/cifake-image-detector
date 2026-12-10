@@ -1,0 +1,454 @@
+sample_id,label,generator,split,score_ai
+ai_art_flux_2_flex_art_02.png,1,Flux,test,0.9855756759643555
+ai_art_glm_image_art_01.png,1,GLM Image,test,0.9918600916862488
+ai_art_seedream_v3_art_10.png,1,Seedream,test,0.40070801973342896
+ai_art_wan_v2.6_art_08.png,1,Wan v2.6,test,0.9819830656051636
+ai_art_flux_2_flex_art_04.png,1,Flux,test,0.9268903732299805
+ai_art_z_image_art_08.png,1,Z,test,0.9894367456436157
+ai_art_glm_image_art_05.png,1,GLM Image,test,0.9682129621505737
+ai_art_sd_3.5_large_art_08.png,1,Sd,test,0.9853513240814209
+ai_art_ideogram_v3_art_05.png,1,Ideogram v3,test,0.9482628107070923
+ai_art_hunyuan_v3_art_10.png,1,Hunyuan v3,test,0.9856897592544556
+ai_art_grok_aurora_art_02.png,1,Grok Aurora,test,0.9972150325775146
+ai_art_hunyuan_v3_art_01.png,1,Hunyuan v3,test,0.7575674653053284
+ai_art_flux_pro_v1.1_art_08.png,1,Flux Pro v1.1,test,0.9809644818305969
+ai_art_gpt_image_1.5_art_08.png,1,GPT Image 1.5,test,0.9869864583015442
+ai_art_ideogram_v3_art_01.png,1,Ideogram v3,test,0.9427048563957214
+ai_art_gemini_3_pro_art_09.png,1,Gemini 3 Pro,test,0.7836953401565552
+ai_art_leonardo_phoenix_art_03.png,1,Leonardo Phoenix,test,0.9021445512771606
+ai_art_grok_aurora_art_04.png,1,Grok Aurora,test,0.9807784557342529
+ai_art_gemini_3_pro_art_08.png,1,Gemini 3 Pro,test,0.9517351388931274
+ai_art_gpt_image_1.5_art_09.png,1,GPT Image 1.5,test,0.6235412955284119
+ai_art_gpt_image_1.5_art_10.png,1,GPT Image 1.5,test,0.5096415877342224
+ai_art_gpt_image_1.5_art_04.png,1,GPT Image 1.5,test,0.9362764358520508
+ai_art_gemini_3_pro_art_05.png,1,Gemini 3 Pro,test,0.3488176763057709
+ai_art_gemini_3_pro_art_10.png,1,Gemini 3 Pro,test,0.955897331237793
+ai_art_gemini_3_pro_art_04.png,1,Gemini 3 Pro,test,0.976611316204071
+ai_art_gpt_image_1.5_art_05.png,1,GPT Image 1.5,test,0.6746578216552734
+ai_art_gpt_image_1.5_art_07.png,1,GPT Image 1.5,test,0.9841948747634888
+ai_art_gemini_3_pro_art_06.png,1,Gemini 3 Pro,test,0.9960466027259827
+ai_art_sd_3.5_large_art_02.png,1,Sd,test,0.8056345582008362
+ai_art_seedream_v4_art_09.png,1,Seedream,test,0.4125487804412842
+ai_art_seedream_v4_art_08.png,1,Seedream,test,0.9245084524154663
+ai_art_gemini_3_pro_art_07.png,1,Gemini 3 Pro,test,0.8533480763435364
+ai_art_gpt_image_1.5_art_06.png,1,GPT Image 1.5,test,0.9564887285232544
+ai_art_gpt_image_1.5_art_02.png,1,GPT Image 1.5,test,0.9880306124687195
+ai_art_gemini_3_pro_art_03.png,1,Gemini 3 Pro,test,0.9638530611991882
+ai_art_leonardo_phoenix_art_09.png,1,Leonardo Phoenix,test,0.5733165144920349
+ai_art_gemini_3_pro_art_02.png,1,Gemini 3 Pro,test,0.9932014346122742
+ai_art_recraft_v3_art_04.png,1,Recraft v3,test,0.8747530579566956
+ai_art_gpt_image_1.5_art_03.png,1,GPT Image 1.5,test,0.9015425443649292
+ai_art_recraft_v3_art_06.png,1,Recraft v3,test,0.9325647950172424
+ai_art_gpt_image_1.5_art_01.png,1,GPT Image 1.5,test,0.968296229839325
+ai_art_flux_pro_v1.1_art_02.png,1,Flux Pro v1.1,test,0.9630665183067322
+ai_art_gemini_3_pro_art_01.png,1,Gemini 3 Pro,test,0.8316692113876343
+ai_art_qwen_2512_art_03.png,1,Qwen 2512,test,0.9911385178565979
+ai_art_wan_v2.6_art_05.png,1,Wan v2.6,test,0.49656903743743896
+ai_art_flux_schnell_art_04.png,1,Flux Schnell,test,0.9324401021003723
+ai_art_z_image_art_01.png,1,Z,test,0.33146902918815613
+ai_art_flux_schnell_art_05.png,1,Flux Schnell,test,0.6986716985702515
+ai_art_qwen_2512_art_10.png,1,Qwen 2512,test,0.9887226819992065
+ai_portrait_recraft_v3_portrait_05.png,1,Recraft v3,test,0.9643819332122803
+ai_portrait_flux_pro_v1.1_portrait_08.png,1,Flux Pro v1.1,test,0.9465209245681763
+ai_portrait_recraft_v3_portrait_07.png,1,Recraft v3,test,0.9494671821594238
+ai_portrait_qwen_2512_portrait_08.png,1,Qwen 2512,test,0.899861216545105
+ai_portrait_seedream_v3_portrait_01.png,1,Seedream,test,0.9132773876190186
+ai_portrait_wan_v2.6_portrait_05.png,1,Wan v2.6,test,0.9727053642272949
+ai_portrait_flux_schnell_portrait_08.png,1,Flux Schnell,test,0.8571773767471313
+ai_portrait_flux_schnell_portrait_09.png,1,Flux Schnell,test,0.9582606554031372
+ai_portrait_gpt_image_1.5_portrait_01.png,1,GPT Image 1.5,test,0.5031105875968933
+ai_portrait_gemini_3_pro_portrait_10.png,1,Gemini 3 Pro,test,0.8410128951072693
+ai_portrait_gemini_3_pro_portrait_04.png,1,Gemini 3 Pro,test,0.3858458399772644
+ai_portrait_gemini_3_pro_portrait_05.png,1,Gemini 3 Pro,test,0.8775424361228943
+ai_portrait_glm_image_portrait_01.png,1,GLM Image,test,0.9854810833930969
+ai_portrait_ideogram_v3_portrait_02.png,1,Ideogram v3,test,0.7039132714271545
+ai_portrait_gpt_image_1.5_portrait_02.png,1,GPT Image 1.5,test,0.9544550180435181
+ai_portrait_gemini_3_pro_portrait_07.png,1,Gemini 3 Pro,test,0.9589294195175171
+ai_portrait_gemini_3_pro_portrait_06.png,1,Gemini 3 Pro,test,0.7233356237411499
+ai_portrait_gpt_image_1.5_portrait_03.png,1,GPT Image 1.5,test,0.5898289680480957
+ai_portrait_sd_3.5_large_portrait_07.png,1,Sd,test,0.9341988563537598
+ai_portrait_gpt_image_1.5_portrait_07.png,1,GPT Image 1.5,test,0.935822069644928
+ai_portrait_sd_3.5_large_portrait_03.png,1,Sd,test,0.8570734262466431
+ai_portrait_gemini_3_pro_portrait_02.png,1,Gemini 3 Pro,test,0.9050757884979248
+ai_portrait_flux_2_flex_portrait_05.png,1,Flux,test,0.9646029472351074
+ai_portrait_gemini_3_pro_portrait_03.png,1,Gemini 3 Pro,test,0.8928270936012268
+ai_portrait_gpt_image_1.5_portrait_06.png,1,GPT Image 1.5,test,0.3862714469432831
+ai_portrait_glm_image_portrait_05.png,1,GLM Image,test,0.9655017852783203
+ai_portrait_gpt_image_1.5_portrait_10.png,1,GPT Image 1.5,test,0.5291571021080017
+ai_portrait_gpt_image_1.5_portrait_04.png,1,GPT Image 1.5,test,0.040999479591846466
+ai_portrait_gemini_3_pro_portrait_01.png,1,Gemini 3 Pro,test,0.8247947692871094
+ai_portrait_flux_2_flex_portrait_06.png,1,Flux,test,0.9869921207427979
+ai_portrait_leonardo_phoenix_portrait_03.png,1,Leonardo Phoenix,test,0.8968930840492249
+ai_portrait_gpt_image_1.5_portrait_05.png,1,GPT Image 1.5,test,0.7983566522598267
+ai_portrait_z_image_portrait_08.png,1,Z,test,0.9767454266548157
+ai_portrait_ideogram_v3_portrait_08.png,1,Ideogram v3,test,0.8406696915626526
+ai_portrait_gpt_image_1.5_portrait_08.png,1,GPT Image 1.5,test,0.20887061953544617
+ai_portrait_gpt_image_1.5_portrait_09.png,1,GPT Image 1.5,test,0.8858948349952698
+ai_portrait_z_image_portrait_09.png,1,Z,test,0.949163019657135
+ai_portrait_leonardo_phoenix_portrait_09.png,1,Leonardo Phoenix,test,0.8848788142204285
+ai_portrait_gemini_3_pro_portrait_08.png,1,Gemini 3 Pro,test,0.8969588875770569
+ai_portrait_gemini_3_pro_portrait_09.png,1,Gemini 3 Pro,test,0.5838969945907593
+ai_portrait_grok_aurora_portrait_06.png,1,Grok Aurora,test,0.4871334433555603
+ai_portrait_wan_v2.6_portrait_09.png,1,Wan v2.6,test,0.9858222603797913
+ai_portrait_grok_aurora_portrait_05.png,1,Grok Aurora,test,0.8294800519943237
+ai_portrait_qwen_2512_portrait_01.png,1,Qwen 2512,test,0.8912732005119324
+ai_portrait_hunyuan_v3_portrait_04.png,1,Hunyuan v3,test,0.9114140272140503
+ai_portrait_seedream_v3_portrait_08.png,1,Seedream,test,0.913422167301178
+ai_portrait_hunyuan_v3_portrait_06.png,1,Hunyuan v3,test,0.9199596643447876
+ai_portrait_flux_pro_v1.1_portrait_04.png,1,Flux Pro v1.1,test,0.8561981320381165
+ai_portrait_seedream_v3_portrait_09.png,1,Seedream,test,0.7512844800949097
+ai_product_flux_2_flex_product_03.png,1,Flux,test,0.9970319271087646
+ai_product_gpt_image_1.5_product_03.png,1,GPT Image 1.5,test,0.9903164505958557
+ai_product_gpt_image_1.5_product_02.png,1,GPT Image 1.5,test,0.9954847097396851
+ai_product_gpt_image_1.5_product_01.png,1,GPT Image 1.5,test,0.9815930724143982
+ai_product_hunyuan_v3_product_08.png,1,Hunyuan v3,test,0.9940431714057922
+ai_product_flux_pro_v1.1_product_01.png,1,Flux Pro v1.1,test,0.9363506436347961
+ai_product_grok_aurora_product_02.png,1,Grok Aurora,test,0.9930976033210754
+ai_product_seedream_v4_product_08.png,1,Seedream,test,0.802264392375946
+ai_product_flux_2_flex_product_05.png,1,Flux,test,0.942905068397522
+ai_product_gpt_image_1.5_product_05.png,1,GPT Image 1.5,test,0.3394489586353302
+ai_product_gpt_image_1.5_product_10.png,1,GPT Image 1.5,test,0.8530157208442688
+ai_product_gpt_image_1.5_product_04.png,1,GPT Image 1.5,test,0.9674596190452576
+ai_product_seedream_v4_product_09.png,1,Seedream,test,0.3061858117580414
+ai_product_gpt_image_1.5_product_06.png,1,GPT Image 1.5,test,0.9916839599609375
+ai_product_gemini_3_pro_product_09.png,1,Gemini 3 Pro,test,0.8185616731643677
+ai_product_gemini_3_pro_product_08.png,1,Gemini 3 Pro,test,0.3042445182800293
+ai_product_gpt_image_1.5_product_07.png,1,GPT Image 1.5,test,0.991152822971344
+ai_product_flux_pro_v1.1_product_07.png,1,Flux Pro v1.1,test,0.19472579658031464
+ai_product_ideogram_v3_product_03.png,1,Ideogram v3,test,0.8800017833709717
+ai_product_leonardo_phoenix_product_08.png,1,Leonardo Phoenix,test,0.9067020416259766
+ai_product_recraft_v3_product_03.png,1,Recraft v3,test,0.994045615196228
+ai_product_z_image_product_02.png,1,Z,test,0.9882028698921204
+ai_product_wan_v2.6_product_07.png,1,Wan v2.6,test,0.9959473013877869
+ai_product_ideogram_v3_product_09.png,1,Ideogram v3,test,0.7139735221862793
+ai_product_sd_3.5_large_product_05.png,1,Sd,test,0.899662971496582
+ai_product_sd_3.5_large_product_04.png,1,Sd,test,0.9658646583557129
+ai_product_z_image_product_04.png,1,Z,test,0.9903282523155212
+ai_product_qwen_2512_product_05.png,1,Qwen 2512,test,0.9566114544868469
+ai_product_qwen_2512_product_10.png,1,Qwen 2512,test,0.9952430129051208
+ai_product_leonardo_phoenix_product_01.png,1,Leonardo Phoenix,test,0.7411876916885376
+ai_product_recraft_v3_product_08.png,1,Recraft v3,test,0.9545029401779175
+ai_product_wan_v2.6_product_03.png,1,Wan v2.6,test,0.9976100921630859
+ai_product_seedream_v4_product_07.png,1,Seedream,test,0.806047260761261
+ai_product_flux_schnell_product_04.png,1,Flux Schnell,test,0.9485049247741699
+ai_product_hunyuan_v3_product_03.png,1,Hunyuan v3,test,0.9985737800598145
+ai_product_gemini_3_pro_product_05.png,1,Gemini 3 Pro,test,0.800669252872467
+ai_product_gemini_3_pro_product_04.png,1,Gemini 3 Pro,test,0.8849345445632935
+ai_product_gemini_3_pro_product_10.png,1,Gemini 3 Pro,test,0.9888020753860474
+ai_product_grok_aurora_product_08.png,1,Grok Aurora,test,0.954404354095459
+ai_product_glm_image_product_01.png,1,GLM Image,test,0.994379460811615
+ai_product_gpt_image_1.5_product_09.png,1,GPT Image 1.5,test,0.9338536858558655
+ai_product_gemini_3_pro_product_06.png,1,Gemini 3 Pro,test,0.9896159172058105
+ai_product_gemini_3_pro_product_07.png,1,Gemini 3 Pro,test,0.3819791376590729
+ai_product_gpt_image_1.5_product_08.png,1,GPT Image 1.5,test,0.9825789928436279
+ai_product_gemini_3_pro_product_03.png,1,Gemini 3 Pro,test,0.9793089628219604
+ai_product_gemini_3_pro_product_02.png,1,Gemini 3 Pro,test,0.981130063533783
+ai_product_glm_image_product_05.png,1,GLM Image,test,0.6048222184181213
+ai_product_flux_schnell_product_01.png,1,Flux Schnell,test,0.6884429454803467
+ai_product_gemini_3_pro_product_01.png,1,Gemini 3 Pro,test,0.9762364029884338
+ai_food_gemini_3_pro_food_04.png,1,Gemini 3 Pro,test,0.9820771217346191
+ai_food_gemini_3_pro_food_10.png,1,Gemini 3 Pro,test,0.6025056838989258
+ai_food_gpt_image_1.5_food_01.png,1,GPT Image 1.5,test,0.875927209854126
+ai_food_gemini_3_pro_food_05.png,1,Gemini 3 Pro,test,0.9890212416648865
+ai_food_seedream_v3_food_03.png,1,Seedream,test,0.23318243026733398
+ai_food_gemini_3_pro_food_07.png,1,Gemini 3 Pro,test,0.9900109171867371
+ai_food_gpt_image_1.5_food_02.png,1,GPT Image 1.5,test,0.9891360998153687
+ai_food_flux_pro_v1.1_food_06.png,1,Flux Pro v1.1,test,0.9952758550643921
+ai_food_gpt_image_1.5_food_03.png,1,GPT Image 1.5,test,0.9556300044059753
+ai_food_leonardo_phoenix_food_07.png,1,Leonardo Phoenix,test,0.887563169002533
+ai_food_gemini_3_pro_food_06.png,1,Gemini 3 Pro,test,0.5118014216423035
+ai_food_gemini_3_pro_food_02.png,1,Gemini 3 Pro,test,0.9955356121063232
+ai_food_flux_schnell_food_05.png,1,Flux Schnell,test,0.2193329781293869
+ai_food_leonardo_phoenix_food_03.png,1,Leonardo Phoenix,test,0.960356593132019
+ai_food_gpt_image_1.5_food_07.png,1,GPT Image 1.5,test,0.9926707744598389
+ai_food_gpt_image_1.5_food_06.png,1,GPT Image 1.5,test,0.994563639163971
+ai_food_flux_schnell_food_10.png,1,Flux Schnell,test,0.9635848999023438
+ai_food_gemini_3_pro_food_03.png,1,Gemini 3 Pro,test,0.9368214011192322
+ai_food_gemini_3_pro_food_01.png,1,Gemini 3 Pro,test,0.34993991255760193
+ai_food_gpt_image_1.5_food_04.png,1,GPT Image 1.5,test,0.7835018038749695
+ai_food_grok_aurora_food_09.png,1,Grok Aurora,test,0.19937355816364288
+ai_food_gpt_image_1.5_food_10.png,1,GPT Image 1.5,test,0.9000518918037415
+ai_food_gpt_image_1.5_food_05.png,1,GPT Image 1.5,test,0.6354132890701294
+ai_food_flux_2_flex_food_10.png,1,Flux,test,0.7474660277366638
+ai_food_sd_3.5_large_food_10.png,1,Sd,test,0.36650779843330383
+ai_food_recraft_v3_food_08.png,1,Recraft v3,test,0.9758886694908142
+ai_food_sd_3.5_large_food_08.png,1,Sd,test,0.04231628030538559
+ai_food_qwen_2512_food_02.png,1,Qwen 2512,test,0.9978412389755249
+ai_food_z_image_food_03.png,1,Z,test,0.9908535480499268
+ai_food_wan_v2.6_food_04.png,1,Wan v2.6,test,0.9914940595626831
+ai_food_hunyuan_v3_food_03.png,1,Hunyuan v3,test,0.9948245286941528
+ai_food_flux_2_flex_food_09.png,1,Flux,test,0.47314563393592834
+ai_food_qwen_2512_food_04.png,1,Qwen 2512,test,0.9910978674888611
+ai_food_z_image_food_10.png,1,Z,test,0.9827529191970825
+ai_food_recraft_v3_food_02.png,1,Recraft v3,test,0.9981266856193542
+ai_food_hunyuan_v3_food_04.png,1,Hunyuan v3,test,0.9932745695114136
+ai_food_wan_v2.6_food_03.png,1,Wan v2.6,test,0.9972211122512817
+ai_food_glm_image_food_01.png,1,GLM Image,test,0.9979225993156433
+ai_food_gpt_image_1.5_food_08.png,1,GPT Image 1.5,test,0.9607442617416382
+ai_food_gpt_image_1.5_food_09.png,1,GPT Image 1.5,test,0.9106488823890686
+ai_food_seedream_v4_food_06.png,1,Seedream,test,0.9758011102676392
+ai_food_ideogram_v3_food_04.png,1,Ideogram v3,test,0.9975903034210205
+ai_food_seedream_v4_food_10.png,1,Seedream,test,0.6629435420036316
+ai_food_glm_image_food_02.png,1,GLM Image,test,0.9791321754455566
+ai_food_grok_aurora_food_07.png,1,Grok Aurora,test,0.3003072142601013
+ai_food_ideogram_v3_food_07.png,1,Ideogram v3,test,0.9965888261795044
+ai_food_gemini_3_pro_food_08.png,1,Gemini 3 Pro,test,0.03525223210453987
+ai_food_flux_pro_v1.1_food_08.png,1,Flux Pro v1.1,test,0.3139035105705261
+ai_food_gemini_3_pro_food_09.png,1,Gemini 3 Pro,test,0.24720214307308197
+ai_animal_ideogram_v3_animal_03.png,1,Ideogram v3,test,0.9199985861778259
+ai_animal_flux_2_flex_animal_06.png,1,Flux,test,0.9546592235565186
+ai_animal_gemini_3_pro_animal_01.png,1,Gemini 3 Pro,test,0.9113678336143494
+ai_animal_flux_pro_v1.1_animal_06.png,1,Flux Pro v1.1,test,0.9690602421760559
+ai_animal_seedream_v3_animal_07.png,1,Seedream,test,0.6301276087760925
+ai_animal_gemini_3_pro_animal_03.png,1,Gemini 3 Pro,test,0.9419265985488892
+ai_animal_gemini_3_pro_animal_02.png,1,Gemini 3 Pro,test,0.9826712012290955
+ai_animal_gemini_3_pro_animal_06.png,1,Gemini 3 Pro,test,0.9402620196342468
+ai_animal_seedream_v4_animal_07.png,1,Seedream,test,0.35819098353385925
+ai_animal_gemini_3_pro_animal_07.png,1,Gemini 3 Pro,test,0.7869216799736023
+ai_animal_gemini_3_pro_animal_05.png,1,Gemini 3 Pro,test,0.9931602478027344
+ai_animal_seedream_v4_animal_04.png,1,Seedream,test,0.895308792591095
+ai_animal_gemini_3_pro_animal_04.png,1,Gemini 3 Pro,test,0.6849648952484131
+ai_animal_gemini_3_pro_animal_10.png,1,Gemini 3 Pro,test,0.9753325581550598
+ai_animal_glm_image_animal_07.png,1,GLM Image,test,0.9758156538009644
+ai_animal_recraft_v3_animal_03.png,1,Recraft v3,test,0.7987797856330872
+ai_animal_flux_schnell_animal_02.png,1,Flux Schnell,test,0.9028580188751221
+ai_animal_z_image_animal_05.png,1,Z,test,0.9921818971633911
+ai_animal_grok_aurora_animal_07.png,1,Grok Aurora,test,0.8491178750991821
+ai_animal_z_image_animal_10.png,1,Z,test,0.9880996346473694
+ai_animal_gpt_image_1.5_animal_08.png,1,GPT Image 1.5,test,0.18186700344085693
+ai_animal_gpt_image_1.5_animal_09.png,1,GPT Image 1.5,test,0.9391735792160034
+ai_animal_recraft_v3_animal_05.png,1,Recraft v3,test,0.9950634837150574
+ai_animal_grok_aurora_animal_03.png,1,Grok Aurora,test,0.9806397557258606
+ai_animal_leonardo_phoenix_animal_09.png,1,Leonardo Phoenix,test,0.8807211518287659
+ai_animal_flux_schnell_animal_08.png,1,Flux Schnell,test,0.9348977208137512
+ai_animal_hunyuan_v3_animal_06.png,1,Hunyuan v3,test,0.921088695526123
+ai_animal_gpt_image_1.5_animal_07.png,1,GPT Image 1.5,test,0.6232942342758179
+ai_animal_gpt_image_1.5_animal_06.png,1,GPT Image 1.5,test,0.764060914516449
+ai_animal_leonardo_phoenix_animal_05.png,1,Leonardo Phoenix,test,0.9845199584960938
+ai_animal_wan_v2.6_animal_07.png,1,Wan v2.6,test,0.9248220920562744
+ai_animal_gpt_image_1.5_animal_04.png,1,GPT Image 1.5,test,0.6863120198249817
+ai_animal_gpt_image_1.5_animal_10.png,1,GPT Image 1.5,test,0.9314587116241455
+ai_animal_gpt_image_1.5_animal_05.png,1,GPT Image 1.5,test,0.9726375937461853
+ai_animal_wan_v2.6_animal_10.png,1,Wan v2.6,test,0.96413254737854
+ai_animal_gpt_image_1.5_animal_01.png,1,GPT Image 1.5,test,0.5108926296234131
+ai_animal_glm_image_animal_08.png,1,GLM Image,test,0.9816447496414185
+ai_animal_gpt_image_1.5_animal_02.png,1,GPT Image 1.5,test,0.9047367572784424
+ai_animal_gpt_image_1.5_animal_03.png,1,GPT Image 1.5,test,0.8975436687469482
+ai_animal_hunyuan_v3_animal_02.png,1,Hunyuan v3,test,0.977196216583252
+ai_animal_sd_3.5_large_animal_03.png,1,Sd,test,0.892495334148407
+ai_animal_gemini_3_pro_animal_09.png,1,Gemini 3 Pro,test,0.9506943821907043
+ai_animal_qwen_2512_animal_10.png,1,Qwen 2512,test,0.9802399277687073
+ai_animal_qwen_2512_animal_05.png,1,Qwen 2512,test,0.9858466982841492
+ai_animal_gemini_3_pro_animal_08.png,1,Gemini 3 Pro,test,0.6917870044708252
+ai_animal_ideogram_v3_animal_08.png,1,Ideogram v3,test,0.8149701356887817
+ai_animal_flux_pro_v1.1_animal_08.png,1,Flux Pro v1.1,test,0.9310382604598999
+ai_animal_flux_2_flex_animal_09.png,1,Flux,test,0.980521559715271
+ai_animal_sd_3.5_large_animal_04.png,1,Sd,test,0.7315452694892883
+ai_landscape_gemini_3_pro_landscape_04.png,1,Gemini 3 Pro,test,0.7020784020423889
+ai_landscape_gemini_3_pro_landscape_10.png,1,Gemini 3 Pro,test,0.06365565210580826
+ai_landscape_gemini_3_pro_landscape_05.png,1,Gemini 3 Pro,test,0.9431987404823303
+ai_landscape_gpt_image_1.5_landscape_08.png,1,GPT Image 1.5,test,0.9546321034431458
+ai_landscape_sd_3.5_large_landscape_09.png,1,Sd,test,0.32878124713897705
+ai_landscape_gemini_3_pro_landscape_07.png,1,Gemini 3 Pro,test,0.9554351568222046
+ai_landscape_flux_schnell_landscape_02.png,1,Flux Schnell,test,0.17087119817733765
+ai_landscape_gemini_3_pro_landscape_06.png,1,Gemini 3 Pro,test,0.6021965742111206
+ai_landscape_sd_3.5_large_landscape_08.png,1,Sd,test,0.9813511371612549
+ai_landscape_gpt_image_1.5_landscape_09.png,1,GPT Image 1.5,test,0.6340763568878174
+ai_landscape_gemini_3_pro_landscape_02.png,1,Gemini 3 Pro,test,0.5029619932174683
+ai_landscape_gemini_3_pro_landscape_03.png,1,Gemini 3 Pro,test,0.9700933694839478
+ai_landscape_gemini_3_pro_landscape_01.png,1,Gemini 3 Pro,test,0.9008919596672058
+ai_landscape_flux_schnell_landscape_10.png,1,Flux Schnell,test,0.16994500160217285
+ai_landscape_wan_v2.6_landscape_04.png,1,Wan v2.6,test,0.9187563061714172
+ai_landscape_grok_aurora_landscape_02.png,1,Grok Aurora,test,0.6676900386810303
+ai_landscape_ideogram_v3_landscape_09.png,1,Ideogram v3,test,0.17078296840190887
+ai_landscape_flux_pro_v1.1_landscape_05.png,1,Flux Pro v1.1,test,0.22748400270938873
+ai_landscape_flux_2_flex_landscape_08.png,1,Flux,test,0.9816523194313049
+ai_landscape_flux_pro_v1.1_landscape_06.png,1,Flux Pro v1.1,test,0.1630943864583969
+ai_landscape_leonardo_phoenix_landscape_02.png,1,Leonardo Phoenix,test,0.3320985734462738
+ai_landscape_grok_aurora_landscape_05.png,1,Grok Aurora,test,0.23038603365421295
+ai_landscape_seedream_v4_landscape_03.png,1,Seedream,test,0.4572933316230774
+ai_landscape_seedream_v4_landscape_02.png,1,Seedream,test,0.6893947720527649
+ai_landscape_leonardo_phoenix_landscape_01.png,1,Leonardo Phoenix,test,0.5422043800354004
+ai_landscape_flux_2_flex_landscape_02.png,1,Flux,test,0.9592397212982178
+ai_landscape_qwen_2512_landscape_02.png,1,Qwen 2512,test,0.850029706954956
+ai_landscape_recraft_v3_landscape_03.png,1,Recraft v3,test,0.9000416994094849
+ai_landscape_recraft_v3_landscape_02.png,1,Recraft v3,test,0.3413831889629364
+ai_landscape_ideogram_v3_landscape_03.png,1,Ideogram v3,test,0.8247999548912048
+ai_landscape_glm_image_landscape_01.png,1,GLM Image,test,0.9693410992622375
+ai_landscape_glm_image_landscape_06.png,1,GLM Image,test,0.45447224378585815
+ai_landscape_qwen_2512_landscape_10.png,1,Qwen 2512,test,0.6605731844902039
+ai_landscape_wan_v2.6_landscape_09.png,1,Wan v2.6,test,0.7368054389953613
+ai_landscape_seedream_v4_landscape_09.png,1,Seedream,test,0.41706332564353943
+ai_landscape_gpt_image_1.5_landscape_02.png,1,GPT Image 1.5,test,0.3919243812561035
+ai_landscape_z_image_landscape_05.png,1,Z,test,0.8619585037231445
+ai_landscape_z_image_landscape_10.png,1,Z,test,0.482928603887558
+ai_landscape_gpt_image_1.5_landscape_03.png,1,GPT Image 1.5,test,0.9300373792648315
+ai_landscape_gpt_image_1.5_landscape_01.png,1,GPT Image 1.5,test,0.9160082936286926
+ai_landscape_gpt_image_1.5_landscape_04.png,1,GPT Image 1.5,test,0.9667778611183167
+ai_landscape_gpt_image_1.5_landscape_10.png,1,GPT Image 1.5,test,0.2986431121826172
+ai_landscape_hunyuan_v3_landscape_10.png,1,Hunyuan v3,test,0.70680171251297
+ai_landscape_gpt_image_1.5_landscape_05.png,1,GPT Image 1.5,test,0.6918054819107056
+ai_landscape_gpt_image_1.5_landscape_07.png,1,GPT Image 1.5,test,0.9815374612808228
+ai_landscape_gemini_3_pro_landscape_08.png,1,Gemini 3 Pro,test,0.8859636783599854
+ai_landscape_gemini_3_pro_landscape_09.png,1,Gemini 3 Pro,test,0.6076163649559021
+ai_landscape_hunyuan_v3_landscape_07.png,1,Hunyuan v3,test,0.7935836315155029
+ai_landscape_gpt_image_1.5_landscape_06.png,1,GPT Image 1.5,test,0.5676776766777039
+real_art_art_68_vintage_botanical_illustration.jpg,0,not_applicable,test,0.9011045098304749
+real_art_art_149_fnoCqGw7AMg.jpg,0,not_applicable,test,0.026175204664468765
+real_art_art_160_PDAzh1rSIa8.jpg,0,not_applicable,test,0.01622423715889454
+real_art_art_152_uH3wpt7gKnQ.jpg,0,not_applicable,test,0.22845129668712616
+real_art_art_057_m-e3AFsfOs0.jpg,0,not_applicable,test,0.3730752766132355
+real_art_art_159_U0_hlwXFLn0.jpg,0,not_applicable,test,0.019182242453098297
+real_art_art_051_PHdLDymaV90.jpg,0,not_applicable,test,0.05007500201463699
+real_art_art_66_still_life_oil_painting_with_fruit.jpg,0,not_applicable,test,0.1207612156867981
+real_art_art_062_dP9U-tIfU3M.jpg,0,not_applicable,test,0.09193472564220428
+real_art_art_032_puf8VwPLAug.jpg,0,not_applicable,test,0.1853678822517395
+real_art_art_144_8XIAf776Fqg.jpg,0,not_applicable,test,0.06656388193368912
+real_art_art_126_wpw8sHoBtSY.jpg,0,not_applicable,test,0.8664708733558655
+real_art_art_62_impressionist_landscape_painting_in_ornate_frame.jpg,0,not_applicable,test,0.05254465341567993
+real_art_art_098_sKHf8VwwFdo.jpg,0,not_applicable,test,0.17185358703136444
+real_art_art_136_rGu8w3QP48o.jpg,0,not_applicable,test,0.06537308543920517
+real_art_art_64_colorful_mural_on_building_exterior.jpg,0,not_applicable,test,0.9705511927604675
+real_art_art_091_IF9x9SGOh1w.jpg,0,not_applicable,test,0.5736531615257263
+real_art_art_153_rleYWWVY4Pc.jpg,0,not_applicable,test,0.31323349475860596
+real_art_art_54_oil_painting_of_flowers_in_vase.jpg,0,not_applicable,test,0.7799013257026672
+real_art_art_169_Uo5MWyegjog.jpg,0,not_applicable,test,0.04976474121212959
+real_art_art_061_XuHkodhmiyk.jpg,0,not_applicable,test,0.0606844425201416
+real_art_art_168_u7zd4x6-dx8.jpg,0,not_applicable,test,0.07887137681245804
+real_art_art_102_rXtXA42Lgzs.jpg,0,not_applicable,test,0.026884833350777626
+real_art_art_131_bPqJ9ssfjqs.jpg,0,not_applicable,test,0.20261386036872864
+real_art_art_55_art_museum_gallery_room_with_framed_paintings.jpg,0,not_applicable,test,0.43147021532058716
+real_art_art_156_u2RlwQc1qiQ.jpg,0,not_applicable,test,0.10620080679655075
+real_portrait_portrait_62_a_group_of_men_standing_and_sitting_next_to_each_other.jpg,0,not_applicable,test,0.3618674874305725
+real_portrait_portrait_077_IIWiU1QXmWY.jpg,0,not_applicable,test,0.05207889899611473
+real_portrait_portrait_65_three_women_sitting_on_a_train_seat_on_cellphones.jpg,0,not_applicable,test,0.08588620275259018
+real_portrait_portrait_77_three_men_smiling_holding_a_wii_controller_in_their_hands.jpg,0,not_applicable,test,0.03974111005663872
+real_portrait_portrait_137_O5BSKKHYiEU.jpg,0,not_applicable,test,0.10877200216054916
+real_portrait_portrait_081_2EmLMaTshko.jpg,0,not_applicable,test,0.08754979819059372
+real_portrait_portrait_050_eoAubhPm6H8.jpg,0,not_applicable,test,0.14334110915660858
+real_portrait_portrait_103_TsvawNBQ7k0.jpg,0,not_applicable,test,0.12530018389225006
+real_portrait_portrait_115_82NWNb5AGWc.jpg,0,not_applicable,test,0.38763272762298584
+real_portrait_portrait_037_M34IAftLLsY.jpg,0,not_applicable,test,0.0891679897904396
+real_portrait_portrait_138_NOcaza8sIBg.jpg,0,not_applicable,test,0.029314007610082626
+real_portrait_portrait_78_a_woman_holding_a_plate_of_cake_covered_in_frosting.jpg,0,not_applicable,test,0.3074450194835663
+real_portrait_portrait_109_IOkL3ZqAapM.jpg,0,not_applicable,test,0.0237130057066679
+real_portrait_portrait_155_3kWZ-gVZAG0.jpg,0,not_applicable,test,0.30265024304389954
+real_portrait_portrait_116_L4CAMVlnRlg.jpg,0,not_applicable,test,0.039484743028879166
+real_portrait_portrait_072_VlOrWGCFl_w.jpg,0,not_applicable,test,0.17713037133216858
+real_portrait_portrait_156_HC2t702jdGo.jpg,0,not_applicable,test,0.025786032900214195
+real_portrait_portrait_113_J_I5FfqShJw.jpg,0,not_applicable,test,0.008969731628894806
+real_portrait_portrait_082_QwsCqHTim98.jpg,0,not_applicable,test,0.03464822098612785
+real_portrait_portrait_75_a_man_wearing_a_suit_and_tie_and_red_hat_with_a_silver_buckl.jpg,0,not_applicable,test,0.20348595082759857
+real_portrait_portrait_051_63KDwZUZQw8.jpg,0,not_applicable,test,0.054634563624858856
+real_portrait_portrait_057_ZbvHaiUwVfo.jpg,0,not_applicable,test,0.037824876606464386
+real_portrait_portrait_136_SwcnAmIRZYc.jpg,0,not_applicable,test,0.06324861943721771
+real_portrait_portrait_125_Oz7_usBqwuY.jpg,0,not_applicable,test,0.5988750457763672
+real_portrait_portrait_074_P_pjzMeIbj8.jpg,0,not_applicable,test,0.03717898204922676
+real_portrait_portrait_036_IHJtKBe9xNs.jpg,0,not_applicable,test,0.4999186098575592
+real_portrait_portrait_158_8kDx62gZRzk.jpg,0,not_applicable,test,0.04489190876483917
+real_product_product_094_oZzoDW61aoM.jpg,0,not_applicable,test,0.6622264385223389
+real_product_product_139_5JuLcub3dYg.jpg,0,not_applicable,test,0.05744200944900513
+real_product_product_058_fX8leXj8Q4o.jpg,0,not_applicable,test,0.6591046452522278
+real_product_product_078_1UFTd1eRamE.jpg,0,not_applicable,test,0.041325293481349945
+real_product_product_145_F7FhTijeOG8.jpg,0,not_applicable,test,0.54966139793396
+real_product_product_71_the_child_smiles_brightly_while_being_handed_a_pink_umbrella.jpg,0,not_applicable,test,0.12007907032966614
+real_product_product_64_a_cat_lying_down_in_a_sink_in_a_bathroom.jpg,0,not_applicable,test,0.2047819048166275
+real_product_product_72_a_group_of_people_are_reading_a_menu_at_the_table.jpg,0,not_applicable,test,0.27915987372398376
+real_product_product_085_Si69OZ_9tg0.jpg,0,not_applicable,test,0.09063457697629929
+real_product_product_057_AZiyMfuAum4.jpg,0,not_applicable,test,0.18404148519039154
+real_product_product_097_g1MocwsEZhI.jpg,0,not_applicable,test,0.1058470606803894
+real_product_product_133_5GibcyAX20Q.jpg,0,not_applicable,test,0.022215424105525017
+real_product_product_053_AxdlcxaModc.jpg,0,not_applicable,test,0.07380156219005585
+real_product_product_044_P3BwhD8sa6M.jpg,0,not_applicable,test,0.09332339465618134
+real_product_product_056_ZQm_wg8jxhI.jpg,0,not_applicable,test,0.1813487559556961
+real_product_product_051_MdZFPwlWMYs.jpg,0,not_applicable,test,0.024109138175845146
+real_product_product_143_kVuPfz-3HKw.jpg,0,not_applicable,test,0.02433782070875168
+real_product_product_128_wk8ilTaXqw4.jpg,0,not_applicable,test,0.05669168382883072
+real_product_product_156_qiMmrWdYZfg.jpg,0,not_applicable,test,0.08592633157968521
+real_product_product_074_y26NHYSTZRk.jpg,0,not_applicable,test,0.048914261162281036
+real_product_product_037_sxh5dE2bD50.jpg,0,not_applicable,test,0.030177850276231766
+real_product_product_038_3Cgmcux-cpY.jpg,0,not_applicable,test,0.06256893277168274
+real_product_product_56_two_computer_monitors_are_turned_on_on_a_computer_desk.jpg,0,not_applicable,test,0.24124647676944733
+real_product_product_102_kjfdacDML9M.jpg,0,not_applicable,test,0.07844170182943344
+real_product_product_059_Lcqz6UUKXRU.jpg,0,not_applicable,test,0.697202742099762
+real_product_product_089_IYvYz0j7zpA.jpg,0,not_applicable,test,0.34619832038879395
+real_product_product_040_uWrLpDAT81g.jpg,0,not_applicable,test,0.1691930890083313
+real_food_food_118_xXIRSZmzvU8.jpg,0,not_applicable,test,0.10164298862218857
+real_food_food_110_o8PCoxDO8PQ.jpg,0,not_applicable,test,0.656129777431488
+real_food_food_078_tz0moLxAMCc.jpg,0,not_applicable,test,0.027398284524679184
+real_food_food_050_M5kI-5OFviE.jpg,0,not_applicable,test,0.04556352272629738
+real_food_food_143_1fxcQYy5OXc.jpg,0,not_applicable,test,0.011306839063763618
+real_food_food_124_hhZDn50B17c.jpg,0,not_applicable,test,0.06391121447086334
+real_food_food_094_9oUL0x_puck.jpg,0,not_applicable,test,0.43748167157173157
+real_food_food_075_SidputyP-eE.jpg,0,not_applicable,test,0.17124894261360168
+real_food_food_53_a_group_of_people_sitting_around_a_table_filled_with_food.jpg,0,not_applicable,test,0.059560634195804596
+real_food_food_72_a_newly_married_couple_sharing_a_piece_of_there_wedding_cake.jpg,0,not_applicable,test,0.18728627264499664
+real_food_food_54_two_birds_preparing_to_eat_food_off_of_a_plate_that_was_left.jpg,0,not_applicable,test,0.8668814301490784
+real_food_food_038_eD3gkNVlm94.jpg,0,not_applicable,test,0.07060070335865021
+real_food_food_070_4l5BlL6OX7A.jpg,0,not_applicable,test,0.15833015739917755
+real_food_food_059_ELISIYFi-ws.jpg,0,not_applicable,test,0.017225606366991997
+real_food_food_75_a_group_of_people_that_are_standing_in_front_of_a_island.jpg,0,not_applicable,test,0.5235757827758789
+real_food_food_074_v9MpHbQimqY.jpg,0,not_applicable,test,0.059847015887498856
+real_food_food_058_ue4AfKGEQoA.jpg,0,not_applicable,test,0.12214609235525131
+real_food_food_091_nrfSpR3_4yE.jpg,0,not_applicable,test,0.03705916926264763
+real_food_food_126_AgWVcQz1bOA.jpg,0,not_applicable,test,0.06285150349140167
+real_food_food_71_belgium_waffle_loaded_with_bananas_topped_with_powdered_suga.jpg,0,not_applicable,test,0.22879686951637268
+real_food_food_071_9cH-uVU__0c.jpg,0,not_applicable,test,0.20258019864559174
+real_food_food_134_T-tgZmKFRZU.jpg,0,not_applicable,test,0.4162488877773285
+real_food_food_161_AX8z0xXzrUo.jpg,0,not_applicable,test,0.18835018575191498
+real_food_food_081_lgvvFFplBHw.jpg,0,not_applicable,test,0.08424941450357437
+real_food_food_087_oYllk_NdgA0.jpg,0,not_applicable,test,0.13417743146419525
+real_food_food_105_jCTo3MAtzjA.jpg,0,not_applicable,test,0.05179513990879059
+real_animal_animal_061_KKK-mavLRIY.jpg,0,not_applicable,test,0.3981015980243683
+real_animal_animal_163_ujOHucbnC94.jpg,0,not_applicable,test,0.4343092143535614
+real_animal_animal_058_UsDyOmKQjzo.jpg,0,not_applicable,test,0.10355887562036514
+real_animal_animal_127_4sMVrh8-S1g.jpg,0,not_applicable,test,0.9067059755325317
+real_animal_animal_096_nvDnfWuSyD8.jpg,0,not_applicable,test,0.10661504417657852
+real_animal_animal_150_eNi9DGpVYWk.jpg,0,not_applicable,test,0.033288680016994476
+real_animal_animal_037_j3JAI9KXJ-c.jpg,0,not_applicable,test,0.005407723132520914
+real_animal_animal_152_JkVNRBpFSK8.jpg,0,not_applicable,test,0.03762096166610718
+real_animal_animal_134_GVe30cQ8CWU.jpg,0,not_applicable,test,0.036955542862415314
+real_animal_animal_070_iY8qBtToC0o.jpg,0,not_applicable,test,0.04074784368276596
+real_animal_animal_113_knB89oNur0A.jpg,0,not_applicable,test,0.24507729709148407
+real_animal_animal_155_85YNg0KtSPw.jpg,0,not_applicable,test,0.4165356755256653
+real_animal_animal_161_f3Os5oCc874.jpg,0,not_applicable,test,0.17870092391967773
+real_animal_animal_122_t81H__wdxlc.jpg,0,not_applicable,test,0.6050348281860352
+real_animal_animal_098_RMj_T-DMgDA.jpg,0,not_applicable,test,0.6149696707725525
+real_animal_animal_088_1tXeMpkssik.jpg,0,not_applicable,test,0.281902015209198
+real_animal_animal_080_49TMUrNQDQ0.jpg,0,not_applicable,test,0.33940884470939636
+real_animal_animal_75_a_family_of_giraffes_by_a_few_zebras_and_a_gazelle.jpg,0,not_applicable,test,0.6079978942871094
+real_animal_animal_149_E12vXZq9AZA.jpg,0,not_applicable,test,0.050578486174345016
+real_animal_animal_156_yiwB58St4bE.jpg,0,not_applicable,test,0.18025551736354828
+real_animal_animal_55_a_horse_in_a_pasture_of_tall_grass_observing_an_energetic_do.jpg,0,not_applicable,test,0.29183340072631836
+real_animal_animal_079_m_wgaQ-sQPQ.jpg,0,not_applicable,test,0.07674276828765869
+real_animal_animal_52_a_cat_sitting_on_the_floor_watching_television.jpg,0,not_applicable,test,0.2089553028345108
+real_animal_animal_54_a_man_riding_a_horse_drawn_carriage_on_a_race_track.jpg,0,not_applicable,test,0.2596975564956665
+real_animal_animal_72_a_cat_sprawled_out_over_the_top_of_a_laptop_computer_keyboar.jpg,0,not_applicable,test,0.07260137051343918
+real_animal_animal_106_ejAz1xfCyNM.jpg,0,not_applicable,test,0.430962473154068
+real_animal_animal_116_dSAzIH5UtOI.jpg,0,not_applicable,test,0.12388937920331955
+real_landscape_landscape_073_gtabImSzH-g.jpg,0,not_applicable,test,0.10262538492679596
+real_landscape_landscape_135_Bwkl85sszNM.jpg,0,not_applicable,test,0.17822135984897614
+real_landscape_landscape_58_a_passenger_train_that_has_some_graffiti_on_it.jpg,0,not_applicable,test,0.35002902150154114
+real_landscape_landscape_051_4k8UHZC1-6k.jpg,0,not_applicable,test,0.11350438743829727
+real_landscape_landscape_048_PA0KerQ0lHg.jpg,0,not_applicable,test,0.8985843062400818
+real_landscape_landscape_71_a_black_and_white_photo_of_a_train.jpg,0,not_applicable,test,0.2021763175725937
+real_landscape_landscape_163_Bz4dHv-9PFQ.jpg,0,not_applicable,test,0.16274236142635345
+real_landscape_landscape_164_tMYDgAySy9w.jpg,0,not_applicable,test,0.10741487145423889
+real_landscape_landscape_155_DqIyKlJa-2s.jpg,0,not_applicable,test,0.1576443910598755
+real_landscape_landscape_128_MasnAA5KqDY.jpg,0,not_applicable,test,0.1354895383119583
+real_landscape_landscape_134_1pFIPoOa--Y.jpg,0,not_applicable,test,0.4510602056980133
+real_landscape_landscape_047_58Mkqady7lE.jpg,0,not_applicable,test,0.057901542633771896
+real_landscape_landscape_152_ayzzI9nOjWY.jpg,0,not_applicable,test,0.1563020646572113
+real_landscape_landscape_111_62_2KGyX13E.jpg,0,not_applicable,test,0.6200921535491943
+real_landscape_landscape_138_78wDBw9ajUk.jpg,0,not_applicable,test,0.08236604928970337
+real_landscape_landscape_074_r2Ug9sXPEHA.jpg,0,not_applicable,test,0.28631746768951416
+real_landscape_landscape_104_6gt7AoSk5pQ.jpg,0,not_applicable,test,0.0562339685857296
+real_landscape_landscape_75_a_city_traffic_signal_and_street_at_night.jpg,0,not_applicable,test,0.07710841298103333
+real_landscape_landscape_137_9CkGNheiEFQ.jpg,0,not_applicable,test,0.1691417247056961
+real_landscape_landscape_049_yFCXHHLEZA0.jpg,0,not_applicable,test,0.04683626815676689
+real_landscape_landscape_62_two_large_jets_sitting_on_top_of_an_airport_runway.jpg,0,not_applicable,test,0.797516405582428
+real_landscape_landscape_065_xMMh-VFGL9M.jpg,0,not_applicable,test,0.12297426164150238
+real_landscape_landscape_63_a_pole_with_a_street_light_and_signs_next_to_a_bare_tree.jpg,0,not_applicable,test,0.07180894911289215
+real_landscape_landscape_101_C27Jip4jz4k.jpg,0,not_applicable,test,0.17684172093868256
+real_landscape_landscape_52_the_train_engine_is_followed_by_a_line_of_open_cars.jpg,0,not_applicable,test,0.7739408612251282
+real_landscape_landscape_148_qgfiux6vEmc.jpg,0,not_applicable,test,0.12767115235328674

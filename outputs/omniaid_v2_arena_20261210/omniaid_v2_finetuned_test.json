@@ -1,0 +1,34 @@
+{
+  "model": "OmniAID v2 adapted on CIFAKE, router + binary head only",
+  "selected_epoch": 1,
+  "selected_validation_auroc": 0.971875,
+  "split_counts": {
+    "train_used": 1339,
+    "validation_used": 246,
+    "test_used": 453,
+    "test_manifest": 453
+  },
+  "test": {
+    "n": 453,
+    "real_n": 159,
+    "ai_n": 294,
+    "auroc": 0.9381979206777051,
+    "auprc": 0.9662490028977603,
+    "accuracy_at_0_5": 0.8543046357615894,
+    "precision_ai_at_0_5": 0.9222222222222223,
+    "recall_ai_at_0_5": 0.8469387755102041,
+    "fpr_at_0_5": 0.1320754716981132,
+    "confusion_tn_fp_fn_tp": [
+      [
+        138,
+        21
+      ],
+      [
+        45,
+        249
+      ]
+    ]
+  },
+  "latency_ms_per_image_median": 157.3390809353441,
+  "latency_ms_per_image_p95": 158.60972087830305
+}

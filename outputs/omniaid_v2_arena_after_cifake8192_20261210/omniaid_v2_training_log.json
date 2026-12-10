@@ -1,0 +1,39 @@
+{
+  "model": "OmniAID v2 CLIP ViT-L/14@336",
+  "adaptation": "router + binary head only; all ViT/MoE weights frozen",
+  "dataset": "CIFAKE, split manifest seed 20261207",
+  "seed": 20261207,
+  "gpu": "NVIDIA TITAN Xp",
+  "batch_size": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_n": 1339,
+      "mean_loss": 0.36686885912569045,
+      "validation": {
+        "n": 246,
+        "real_n": 150,
+        "ai_n": 96,
+        "auroc": 0.9729166666666667,
+        "auprc": 0.9537187516068303,
+        "accuracy_at_0_5": 0.9065040650406504,
+        "precision_ai_at_0_5": 0.8924731182795699,
+        "recall_ai_at_0_5": 0.8645833333333334,
+        "fpr_at_0_5": 0.06666666666666667,
+        "confusion_tn_fp_fn_tp": [
+          [
+            140,
+            10
+          ],
+          [
+            13,
+            83
+          ]
+        ]
+      },
+      "seconds": 487.7709572315216
+    }
+  ],
+  "validation_checkpoint_selection": "highest validation AUROC",
+  "trained_checkpoint": "outputs/omniaid_v2_arena_after_cifake8192_20261210/omniaid_v2_cifake_router_head.pt"
+}
