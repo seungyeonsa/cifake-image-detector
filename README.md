@@ -1,6 +1,6 @@
 # FoodProof · OmniAID 이미지 판별 데모
 
-**현재 기본 모델:** OmniAID v2에 CIFAKE와 AI Detector Arena v0.1로 router/head를 추가 학습한 이진 분류기입니다. 8082 서비스도 이 모델로 교체했습니다. 기존 CIFAKE scratch CNN 체크포인트는 활성 모델에서 제외했습니다.
+**현재 모델:** OmniAID v2에 CIFAKE와 AI Detector Arena v0.1로 router/head를 추가 학습한 이진 분류기입니다. 8082가 이 모델과 기존 검토 UI를 사용합니다.
 
 **요약:** 사용자가 제공한 76 real + 76 Gemini 표본에서 threshold `0.4323500097` 기준 정확도 80.26%, real→AI 오탐 3/76(3.95%)이었습니다. 정확도의 95% Wilson 구간은 73.2–85.8%입니다. 이는 소규모 고정 표본 결과이며 서비스 성능 보증이 아닙니다. 실제 환불 판단이나 고객 의도 판정에 사용하면 안 됩니다.
 
@@ -55,6 +55,10 @@ python -m foodproof.omniaid_server
 ```bash
 # OmniAID 공개 base 가중치 다운로드 및 SHA 검증
 python scripts/download_omniaid_checkpoint.py --out outputs/pretrained/omniaid_v2
+
+# CIFAKE 데이터 다운로드 및 manifest/split 생성
+python scripts/download_cifake.py
+python scripts/prepare_cifake.py
 
 # Arena 데이터 준비 및 manifest/split 감사
 python scripts/prepare_ai_detector_arena.py

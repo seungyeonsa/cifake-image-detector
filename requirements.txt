@@ -1,9 +1,0 @@
---extra-index-url https://download.pytorch.org/whl/cu121
-torch==2.2.2+cu121
-torchvision==0.17.2+cu121
-numpy==1.24.4
-Pillow==10.2.0
-scikit-learn==1.1.1
-opencv-python==4.7.0.72
-pyarrow==13.0.0
-huggingface-hub==0.17.3

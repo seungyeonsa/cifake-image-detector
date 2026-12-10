@@ -14,7 +14,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from foodproof.omniaid_v2 import OmniAID
 
 SEED=20261207
-CKPT_DEFAULT='/tmp/omniaid-v2/ckpt/checkpoint_omniaid_v2.pth'
+CKPT_DEFAULT=str(Path(__file__).resolve().parents[1]/'outputs/pretrained/omniaid_v2/ckpt/checkpoint_omniaid_v2.pth')
 BASE_SHA256='919338928cab88cef1e6e4b85777749c74bdff6a1796fcd7e43a91422327f906'
 MEAN=[.48145466,.4578275,.40821073]; STD=[.26862954,.26130258,.27577711]
 
